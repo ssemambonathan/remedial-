@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<books>
+    <book>
+        <title>PHP & MySQL: Server-side Web Development</title>
+        <author>Jon Duckett</author>
+        <year>2022</year>
+        <price>39.99</price>
+    </book>
+    <book>
+        <title>XML: Visual QuickStart Guide</title>
+        <author>Kevin Howard Goldberg</author>
+        <year>2008</year>
+        <price>29.99</price>
+    </book>
+    <book>
+        <title>Modern JavaScript for the Impatient</title>
+        <author>Cay S. Horstmann</author>
+        <year>2020</year>
+        <price>44.99</price>
+    </book>
+    <book>
+        <title>Learning PHP, MySQL & JavaScript</title>
+        <author>Robin Nixon</author>
+        <year>2021</year>
+        <price>49.99</price>
+    </book>
+</books>
